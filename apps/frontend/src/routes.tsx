@@ -120,3 +120,4 @@ export const routes: (user: User) => RoutesType = (user: User) => [
   ...topRoutes(user),
   ...bottomRoutes(user),
 ];
+
