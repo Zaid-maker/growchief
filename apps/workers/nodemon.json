@@ -1,0 +1,6 @@
+{
+  "watch": ["src/**", "../../shared/**"],
+  "ext": "ts",
+  "ignore": ["dist"],
+  "exec": "nest start"
+}
